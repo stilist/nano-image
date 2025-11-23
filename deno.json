@@ -1,0 +1,13 @@
+{
+  "imports": {
+    "lodash": "npm:lodash-es@^4.17.21"
+  },
+  "permissions": {
+    "required-permissions": {
+      "env": true,
+      "net": true,
+      "read": ["prompt.markdown", "system instruction.markdown", "system prompt.markdown", "./prompts"],
+      "write": ["./generated"]
+    }
+  }
+}

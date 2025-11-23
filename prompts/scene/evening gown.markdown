@@ -1,0 +1,1 @@
+Candid portrait of a @randomEthnicity{} woman in an elegant @randomColor{} evening dress with a @randomEmotion{"happy"} smile. The image was captured in the late afternoon of a fall day in @randomN{1940, 1965}. She standing beside a podium in front of @randomN{3, 7} other adults and holding a flute of champagne.

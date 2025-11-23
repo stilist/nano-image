@@ -1,0 +1,8 @@
+**24 mm lens**
+
+* **Category:** Wide / Landscape / Dynamic.
+* **Priority:** Context and scale.
+* **Distortion:** Noticeable. Objects close to the lens appear unnaturally large; the background appears distant. Vertical lines near the edges may tilt (perspective distortion).
+* **Compression:** None / Expansion. Space feels expanded. The distance between the foreground and background is exaggerated.
+* **Aesthetic:** Immersive and dramatic. Used for landscapes, architecture, or dynamic, edgy portraits where the viewer feels "inside" the scene.
+* **Depth of Field:** Deep. Harder to get a blurry background unless the subject is extremely close.
